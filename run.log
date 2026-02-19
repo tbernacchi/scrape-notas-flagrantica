@@ -1,0 +1,38 @@
+Iniciando Chrome...
+Coletando imagens da página principal de notas...
+  Encontradas 1828 imagens na página principal.
+Coletando links das páginas de notas...
+Traceback (most recent call last):
+  File "/Users/tadeu/scrape-notas-flagrantica/download_notas.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "/Users/tadeu/scrape-notas-flagrantica/download_notas.py", line 207, in main
+    note_links = collect_note_links(driver)
+  File "/Users/tadeu/scrape-notas-flagrantica/download_notas.py", line 60, in collect_note_links
+    WebDriverWait(driver, 15).until(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        EC.presence_of_element_located((By.CSS_SELECTOR, "a[href*='/notas/']"))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/tadeu/scrape-notas-flagrantica/venv/lib/python3.13/site-packages/selenium/webdriver/support/wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+0   chromedriver                        0x0000000100b57928 cxxbridge1$str$ptr + 3098388
+1   chromedriver                        0x0000000100b4fc04 cxxbridge1$str$ptr + 3066352
+2   chromedriver                        0x000000010063283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x000000010067bd7c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 375360
+4   chromedriver                        0x00000001006bafe8 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 634028
+5   chromedriver                        0x000000010067007c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326976
+6   chromedriver                        0x0000000100b16884 cxxbridge1$str$ptr + 2831984
+7   chromedriver                        0x0000000100b19fcc cxxbridge1$str$ptr + 2846136
+8   chromedriver                        0x0000000100afb578 cxxbridge1$str$ptr + 2720612
+9   chromedriver                        0x0000000100b1a850 cxxbridge1$str$ptr + 2848316
+10  chromedriver                        0x0000000100aeb640 cxxbridge1$str$ptr + 2655276
+11  chromedriver                        0x0000000100b3e194 cxxbridge1$str$ptr + 2994048
+12  chromedriver                        0x0000000100b3e310 cxxbridge1$str$ptr + 2994428
+13  chromedriver                        0x0000000100b4f85c cxxbridge1$str$ptr + 3065416
+14  libsystem_pthread.dylib             0x000000019a969c08 _pthread_start + 136
+15  libsystem_pthread.dylib             0x000000019a964ba8 thread_start + 8
+

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pirâmide Olfativa</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { min-height: 100%; background: #fff; display: flex; justify-content: center; align-items: center; font-family: system-ui, sans-serif; }
+    .pyramid { text-align: center; padding: 24px; }
+    .pyramid-section { margin-bottom: 28px; }
+    .pyramid-section .section-head { display: flex; align-items: center; justify-content: center; gap: 12px; margin-bottom: 14px; }
+    .pyramid-section .section-head::before,
+    .pyramid-section .section-head::after { content: ""; flex: 1; max-width: 120px; height: 1px; background: #ddd; }
+    .pyramid-section h3 { font-size: 13px; font-weight: 600; letter-spacing: 0.02em; color: #444; white-space: nowrap; }
+    .pyramid-block { margin-bottom: 4px; }
+    table.pyramid-row { border-collapse: collapse; margin: 0 auto 12px; table-layout: fixed; }
+    table.pyramid-row:last-child { margin-bottom: 0; }
+    table.pyramid-row td { vertical-align: bottom; text-align: center; padding: 0 0.375rem; }
+    .note-cell-inner { text-align: center; width: 100%; }
+    .note-cell-inner img { display: block; width: 100%; max-width: 2.75rem; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 8px; margin: 0 auto; image-rendering: -webkit-optimize-contrast; image-rendering: crisp-edges; }
+    .note-cell-inner .note-label { display: block; font-size: 10px; margin-top: 6px; color: #555; line-height: 1.2; word-break: normal; overflow-wrap: break-word; }
+    .note-cell-inner .note-placeholder-icon { display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 1; background: #f0f0f0; border-radius: 8px; font-size: 1.2rem; color: #999; }
+  </style>
+</head>
+<body>
+  <div class="pyramid">
+<section class="pyramid-section"><div class="section-head"><h3>NOTAS DE TOPO</h3></div><div class="pyramid-block">
+<table class="pyramid-row"><tr><td style="width: max(2.70rem, 5rem);"><div class="note-cell-inner"><img src="../../../notas_imagens_upscaled/grapefruit_leaf.jpg" alt="Toranja" loading="lazy" /><div class="note-label">Toranja</div></div></td><td style="width: max(2.56rem, 5rem);"><div class="note-cell-inner"><img src="../../../notas_imagens_upscaled/limão_verdadeiro.jpg" alt="Limão" loading="lazy" /><div class="note-label">Limão</div></div></td><td style="width: max(2.41rem, 5rem);"><div class="note-cell-inner"><img src="../../../notas_imagens_upscaled/hortelã.jpg" alt="Hortelã" loading="lazy" /><div class="note-label">Hortelã</div></div></td><td style="width: max(2.27rem, 5rem);"><div class="note-cell-inner"><img src="../../../notas_imagens_upscaled/bergamota.jpg" alt="Bergamota" loading="lazy" /><div class="note-label">Bergamota</div></div></td><td style="width: max(2.12rem, 5rem);"><div class="note-cell-inner"><img src="../../../notas_imagens_upscaled/pimenta_rosa.jpg" alt="Pimenta Rosa" loading="lazy" /><div class="note-label">Pimenta Rosa</div></div></td></tr></table>
+<table class="pyramid-row"><tr><td style="width: max(1.97rem, 5rem);"><div class="note-cell-inner"><div class="note-placeholder-icon">?</div><div class="note-label">Aldehydes</div></div></td><td style="width: max(1.83rem, 5rem);"><div class="note-cell-inner"><img src="../../../notas_imagens_upscaled/coentro.jpg" alt="Coentro" loading="lazy" /><div class="note-label">Coentro</div></div></td></tr></table>
+</div></section>
+<section class="pyramid-section"><div class="section-head"><h3>NOTAS DE CORAÇÃO</h3></div><div class="pyramid-block">
+<table class="pyramid-row"><tr><td style="width: max(2.70rem, 5rem);"><div class="note-cell-inner"><img src="../../../notas_imagens_upscaled/gin.jpg" alt="Gengibre" loading="lazy" /><div class="note-label">Gengibre</div></div></td><td style="width: max(2.41rem, 5rem);"><div class="note-cell-inner"><img src="../../../notas_imagens_upscaled/noz_moscada.jpg" alt="Noz-moscada" loading="lazy" /><div class="note-label">Noz-moscada</div></div></td><td style="width: max(2.12rem, 5rem);"><div class="note-cell-inner"><img src="../../../notas_imagens_upscaled/jasmim.jpg" alt="Jasmim" loading="lazy" /><div class="note-label">Jasmim</div></div></td><td style="width: max(1.83rem, 5rem);"><div class="note-cell-inner"><img src="../../../notas_imagens_upscaled/mel.jpg" alt="Melão" loading="lazy" /><div class="note-label">Melão</div></div></td></tr></table>
+</div></section>
+<section class="pyramid-section"><div class="section-head"><h3>NOTAS DE BASE</h3></div><div class="pyramid-block">
+<table class="pyramid-row"><tr><td style="width: max(2.70rem, 5rem);"><div class="note-cell-inner"><img src="../../../notas_imagens_upscaled/incenso.jpg" alt="Incenso" loading="lazy" /><div class="note-label">Incenso</div></div></td><td style="width: max(2.56rem, 5rem);"><div class="note-cell-inner"><img src="../../../notas_imagens_upscaled/amberketal.jpg" alt="Âmbar" loading="lazy" /><div class="note-label">Âmbar</div></div></td><td style="width: max(2.41rem, 5rem);"><div class="note-cell-inner"><img src="../../../notas_imagens_upscaled/cedro.jpg" alt="Cedro" loading="lazy" /><div class="note-label">Cedro</div></div></td><td style="width: max(2.27rem, 5rem);"><div class="note-cell-inner"><img src="../../../notas_imagens_upscaled/indian_sandalwood.jpg" alt="Sândalo" loading="lazy" /><div class="note-label">Sândalo</div></div></td><td style="width: max(2.12rem, 5rem);"><div class="note-cell-inner"><img src="../../../notas_imagens_upscaled/patchouli.jpg" alt="Patchouli" loading="lazy" /><div class="note-label">Patchouli</div></div></td><td style="width: max(1.97rem, 5rem);"><div class="note-cell-inner"><div class="note-placeholder-icon">?</div><div class="note-label">Amberwood</div></div></td><td style="width: max(1.83rem, 5rem);"><div class="note-cell-inner"><div class="note-placeholder-icon">?</div><div class="note-label">Ládano</div></div></td></tr></table>
+</div></section>
+  </div>
+</body>
+</html>

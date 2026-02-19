@@ -1,0 +1,106 @@
+[
+  {
+    "nome": "amadeirado aromático",
+    "hex": "#7AAA96"
+  },
+  {
+    "nome": "aromático",
+    "hex": "#81C7BE"
+  },
+  {
+    "nome": "musgo",
+    "hex": "#82A082"
+  },
+  {
+    "nome": "chipre",
+    "hex": "#8CA08C"
+  },
+  {
+    "nome": "fresco especiado",
+    "hex": "#98D272"
+  },
+  {
+    "nome": "amadeirado",
+    "hex": "#9A7C68"
+  },
+  {
+    "nome": "tabaco",
+    "hex": "#A08264"
+  },
+  {
+    "nome": "verde",
+    "hex": "#A0C8A0"
+  },
+  {
+    "nome": "aquático",
+    "hex": "#A0D2DC"
+  },
+  {
+    "nome": "herbal",
+    "hex": "#AACBB2"
+  },
+  {
+    "nome": "couro",
+    "hex": "#B49682"
+  },
+  {
+    "nome": "fresco",
+    "hex": "#C2E7ED"
+  },
+  {
+    "nome": "defumado",
+    "hex": "#C7C1D1"
+  },
+  {
+    "nome": "âmbar",
+    "hex": "#C86938"
+  },
+  {
+    "nome": "oriental",
+    "hex": "#CDA078"
+  },
+  {
+    "nome": "especiado",
+    "hex": "#D29678"
+  },
+  {
+    "nome": "balsâmico",
+    "hex": "#DBC8B5"
+  },
+  {
+    "nome": "especiado quente",
+    "hex": "#E58D76"
+  },
+  {
+    "nome": "floral",
+    "hex": "#E8B4D2"
+  },
+  {
+    "nome": "almíscarado",
+    "hex": "#EBE3F0"
+  },
+  {
+    "nome": "talcado",
+    "hex": "#F2E9E1"
+  },
+  {
+    "nome": "baunilha",
+    "hex": "#F5DEB3"
+  },
+  {
+    "nome": "floral branco",
+    "hex": "#F8F0F8"
+  },
+  {
+    "nome": "frutado",
+    "hex": "#FFC8A0"
+  },
+  {
+    "nome": "doce",
+    "hex": "#FFDAB9"
+  },
+  {
+    "nome": "cítrico",
+    "hex": "#FFF35B"
+  }
+]

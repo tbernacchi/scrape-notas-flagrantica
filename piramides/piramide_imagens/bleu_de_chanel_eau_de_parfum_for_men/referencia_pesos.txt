@@ -1,0 +1,32 @@
+Referência de pesos por nota – extraída do Fragrantica
+============================================================
+
+Os pesos vêm da QUANTIDADE DE VOTOS DOS USUÁRIOS no site Fragrantica.
+O site já define cada nota maior ou menor conforme os votos; este arquivo
+é só a exportação desse dado (width/opacity no HTML) para você usar.
+
+Use para criar imagens em tamanhos diferentes:
+  pequeno = menos votos (ex.: 32x32 px)
+  médio   = votos médios (ex.: 48x48 px)
+  grande  = mais votos (ex.: 64x64 px)
+
+Colunas: secao | nota | peso (0.5–1.8) | rem | tamanho_sugerido
+
+  topo      Toranja               peso=1.250   2.70rem   grande
+  topo      Limão                 peso=1.183   2.56rem   grande
+  topo      Hortelã               peso=1.117   2.41rem   médio
+  topo      Bergamota             peso=1.050   2.27rem   médio
+  topo      Pimenta Rosa          peso=0.983   2.12rem   médio
+  topo      Aldeídos              peso=0.917   1.97rem   médio
+  topo      Coentro               peso=0.850   1.83rem   pequeno
+  coracao   Gengibre              peso=1.250   2.70rem   grande
+  coracao   Noz-moscada           peso=1.117   2.41rem   médio
+  coracao   Jasmim                peso=0.983   2.12rem   médio
+  coracao   Melão                 peso=0.850   1.83rem   pequeno
+  base      Incenso               peso=1.250   2.70rem   grande
+  base      Âmbar                 peso=1.183   2.56rem   grande
+  base      Cedro                 peso=1.117   2.41rem   médio
+  base      Sândalo               peso=1.050   2.27rem   médio
+  base      Patchouli             peso=0.983   2.12rem   médio
+  base      Madeira de Âmbar      peso=0.917   1.97rem   médio
+  base      Ládano                peso=0.850   1.83rem   pequeno
